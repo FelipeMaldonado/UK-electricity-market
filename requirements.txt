@@ -1,0 +1,10 @@
+pypsa>=0.26
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+geopandas>=0.13
+plotly>=5.18
+requests>=2.31
+pvlive-api>=0.9
+highspy>=1.7       # HiGHS solver (free, fast, used by pypsa.optimize)
+python-dotenv>=1.0
